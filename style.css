@@ -1,0 +1,263 @@
+*{
+  margin: 0;
+  padding:0;
+  font-family: "Open Sans", sans-serif;
+  box-sizing: border-box;
+}
+body{
+  color: white;
+  background: #000;
+  text-transform: uppercase;
+}
+a{ font-weight: bold;
+  text-decoration: none;
+}
+li{
+  list-style: none;
+  text-transform: capitalize;
+}
+p{
+  
+  font-weight:bold;
+  font-size: 18px;
+  letter-spacing: 7px;
+  color: #FFC178;
+}
+h2{
+
+  font-weight: bold;
+  font-size: 64px;
+}
+h6{
+  font-weight: 200px;
+  line-height: 32px;
+  font-size: 14px;
+  letter-spacing: 0px;
+  margin-top: 20px;
+}
+.anchor{
+  color:#FBD784;
+  font-weight: bold;
+  font-size: 18px;
+  line-height: 7;
+}
+nav{
+  top: 0;
+  left: 0;
+  position: absolute;
+  width: 100%;
+}
+.container{
+  width: 1320px;
+  margin: auto;
+}
+/*  common css end*/
+
+       /* navbar start */
+.navbar{ 
+  position: relative;
+  margin: auto;
+  padding-top: 28px;
+  display: flex;
+  justify-content: space-between;
+ }
+.navbar ul{
+ display: flex;
+ gap: 60px;
+}
+.navbar ul li a{
+  color: white;
+  font-weight: 600;
+}
+      /* navbar end */
+
+      /* banner part start */
+#banner{
+  padding: 326px 0px 439px 0px;
+  background-image: url("images/banner.jpg");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+}
+.banner-content p{
+  line-height: 73px;
+}
+.banner-content h1 span{
+  display: block;
+  font-weight:bold;
+  font-size: 96px;
+  
+}
+.banner-content h1{
+  font-size: 88px;
+  font-weight: normal;
+ 
+}
+     /* banner part end */
+
+       /* holiday part start */
+#holiday{
+  padding: 260px 0px;
+}
+.holiday-content{
+  display: flex;
+  gap: 139px;
+  align-items: center;
+}
+.holiday-content p{
+  color: #FFC178;
+  font-weight: bold;
+  letter-spacing: 6px;
+  font-size: 18px;
+  
+  line-height: 3;
+}
+     /* holiday part end */
+
+       /* scenario part start */   
+#scenario{ 
+  background-image: url("images/scenario.jpg");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+}
+.scenario-content {
+  padding: 560px 0px 33px 0px;
+  text-align: center;
+}
+.scenario-content p{
+  line-height: 3;
+}
+.scenario-content h6 span{
+  display: block;
+}
+.scenario-content h2 span{
+  display: block;
+}
+    /* explore part start */
+#explore{
+  padding: 160px 0px;
+}
+.explore-part{
+  display: flex;
+  justify-content: space-between;
+}
+
+.exp h5{
+  padding: 39px 0px;
+  font-weight: normal;
+  font-size: 14px;
+  
+}
+.exp a{
+  color:#FBD784;
+  font-weight: bold;
+  font-size: 18px;
+  
+}
+.explore-content{
+  position: relative;
+  width: 350px;
+  text-align: center;
+   overflow: hidden;
+}
+.explore-content .exp{
+  visibility: hidden;
+  position: absolute;
+  bottom:-100%;
+  left: 0;
+  width: 100%;
+  background-color: #4e0a0a4d;
+  padding: 162px 51px 56px 50px;
+  transition: .4s linear;
+}
+.explore-content:hover .exp{
+  visibility:visible;
+  bottom: 0px;
+}
+
+    /* scenario part end */
+
+    /* culture part start */
+#culture{
+  padding: 0px 0px 260px 0px;
+}
+.culture-content{
+  display: flex;
+  align-items:center ;
+  gap: 37px;
+}
+     /* culture part start */
+
+     /* footer 1st part start */
+.footer-1st-part{
+  display: flex;
+  justify-content: space-between;
+}
+.foot{
+  display: flex;
+  gap: 20px;
+  align-items: center;
+}
+.foot p span{
+  letter-spacing: normal;
+  font-weight: normal;
+}
+button{
+  padding: 20px 50px;
+  background-color: #FFA343;
+  font-weight: bold;
+  border-radius: 10px;
+}
+     /* footer 1st part end */
+
+     /* footer 2nd part start */
+.footer-2nd-part{
+  display: flex;
+  justify-content: space-between;
+}
+.footer-2nd-part li{
+  line-height: 2;
+ 
+  text-transform: capitalize;
+}
+.footer-2nd-part h3{
+  font-size: 30px;
+}
+.list{ padding-top: 20px;
+  display: flex;
+  gap: 50px;
+  
+}
+.list li span{
+  text-transform:capitalize;
+ color: #FBD784;
+ font-weight: bold;
+ font-size: 20px;
+}
+     /* footer 2nd part end */
+
+     /* end part start */
+.end-part{
+  margin-top:30px;
+  display: flex;
+  justify-content: space-between;
+}
+.pic{ 
+  display: flex;
+ gap: 20px;
+}
+.end-part p{
+  font-size: 15px;
+  font-weight: normal;
+  letter-spacing: normal;
+}
+.the-end{
+  text-align: center;
+}
+
+     /* end part end */
+
+
+ 
+    
